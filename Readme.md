@@ -1,5 +1,13 @@
 # Multimodal Image Search with Cross-Encoder Reranking on the Amazon Berkeley Objects Dataset
 
+## Contributors
+
+This project was developed collaboratively by:
+
+- Karnav Bhattacharya
+- Tanvi Vasoya
+
+
 A text-to-image search engine over the Amazon Berkeley Objects (ABO) dataset,
 with an offline evaluation pipeline that measures whether a cross-encoder
 reranking stage actually improves retrieval quality — and at what latency
